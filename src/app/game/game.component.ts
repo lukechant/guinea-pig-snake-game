@@ -140,27 +140,18 @@ export class GameComponent implements OnInit {
 
   changeDirection(newDirection: string) {
     const direction = newDirection.toLowerCase() as Direction;
-    if (
+
+    const isOpposite =
       (this.direction === Direction.Up && direction === Direction.Down) ||
       (this.direction === Direction.Down && direction === Direction.Up) ||
       (this.direction === Direction.Left && direction === Direction.Right) ||
-      (this.direction === Direction.Right && direction === Direction.Left)
-    ) {
-      // Add this check to ensure the new direction is not the opposite
-      if (this.direction === newDirection) {
-        return;
-      }
+      (this.direction === Direction.Right && direction === Direction.Left);
+
+    if (isOpposite) {
+      return;
     }
 
     this.direction = direction;
-    this.snake = this.snake.map((segment, index) => {
-      const newSegment = { ...segment, direction: direction };
-      if (index === 0 && this.direction === newDirection) {
-        return newSegment;
-      } else {
-        return newSegment;
-      }
-    });
   }
 
 }
