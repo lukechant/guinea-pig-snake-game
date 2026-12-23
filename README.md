@@ -1,5 +1,7 @@
 # GuineaPigSnakeGame
 
+IIRC this was entirely AI generated code as an experiment, whihc i'll continue occasionally until i get something that works rather than actually write any of this code.
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.0.2.
 
 ## Development server
